@@ -1,0 +1,40 @@
+.container {
+  background-color: #e5e5e5;
+  min-height: 100vh;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+.message {
+  margin-bottom: 25px;
+}
+
+.filter-box input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid black;
+  border-radius: 6px;
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background-color: white;
+  border: 2px solid black;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.card p {
+  margin: 8px 0;
+}
